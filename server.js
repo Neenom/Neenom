@@ -24,6 +24,9 @@ const appointments = require('./routes/appointments');
 
 const app = express();
 
+//Elastic Beanstalk runs behind a proxy (needed by express-rate-limit)
+app.set('trust proxy', 1);
+
 //Body parser
 app.use(express.json());
 
