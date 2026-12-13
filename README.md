@@ -25,7 +25,7 @@ class Neenom:
         self.education = "Computer Engineering @ Chulalongkorn University 🇹🇭"
         self.roles     = ["AI Engineer", "Full-Stack Developer"]
         self.interests = ["Machine Learning", "Deep Learning", "Generative AI"]
-        self.currently = "Building LLM-powered apps & learning more about deep learning"
+        self.currently = "Building LLM-powered apps 🚀"
         self.contact   = "phitsineekloen@gmail.com"
 
     def say_hi(self):
